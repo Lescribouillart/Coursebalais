@@ -1,0 +1,11 @@
+{
+  "name": "alpine-line-ski",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "build": "py -3 build.py index.html && node --check server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
